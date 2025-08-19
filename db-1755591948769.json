@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "demo@example.com",
+      "password": "password123"
+    },
+    {
+      "id": 2,
+      "email": "thabiso@example.com",
+      "password": "secret789"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "company": "Acme Corp",
+      "role": "Frontend Developer",
+      "status": "Applied",
+      "dateApplied": "2025-08-10",
+      "details": "Build UI with React and Tailwind. Collaborate with design team.",
+      "location": "Johannesburg",
+      "contact": "hr@acmecorp.com"
+    },
+    {
+      "id": 2,
+      "company": "BlueSky Tech",
+      "role": "Full-Stack Engineer",
+      "status": "Interviewed",
+      "dateApplied": "2025-08-05",
+      "details": "Node.js, PostgreSQL, React. 2 rounds completed.",
+      "location": "Cape Town",
+      "contact": "talent@bluesky.dev"
+    },
+    {
+      "id": 3,
+      "company": "NovaLabs",
+      "role": "QA Analyst",
+      "status": "Rejected",
+      "dateApplied": "2025-07-28",
+      "details": "Manual + automated tests with Playwright.",
+      "location": "Remote",
+      "contact": "jobs@novalabs.io"
+    },
+    {
+      "id": 4,
+      "company": "FinEdge",
+      "role": "React Native Engineer",
+      "status": "Applied",
+      "dateApplied": "2025-08-14",
+      "details": "Mobile app feature work. Expo + RN.",
+      "location": "Pretoria",
+      "contact": "careers@finedge.africa"
+    },
+    {
+      "id": 5,
+      "company": "CloudNine",
+      "role": "DevOps Engineer",
+      "status": "Applied",
+      "dateApplied": "2025-08-16",
+      "details": "AWS, Terraform, CI/CD pipelines.",
+      "location": "Remote",
+      "contact": "ops@cloudnine.com"
+    },
+    {
+      "id": 6,
+      "company": "GreenByte",
+      "role": "UI/UX Designer",
+      "status": "Interviewed",
+      "dateApplied": "2025-08-12",
+      "details": "Figma, user research, design systems.",
+      "location": "Durban",
+      "contact": "design@greenbyte.co"
+    }
+  ]
+}
